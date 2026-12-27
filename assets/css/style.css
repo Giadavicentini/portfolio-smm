@@ -181,7 +181,7 @@ h1 {
 
 .project-box.villa {
   background: #b89a7b;
-  background-image: linear-gradient(180deg,#00000024 5%,#00000020 42%,#000000b8 100%),url("../images/page1_img1_upscayl_4x_upscayl-standard-4x.png");
+  background-image: url("../images/page1_img1_upscayl_4x_upscayl-standard-4x.png");
 }
 
 .project-box.fenix {
