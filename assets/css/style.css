@@ -180,15 +180,7 @@ h1 {
 }
 
 .project-box.villa {
-  background-color: #b89a7b;
-  background-image: url("../images/page1_img1_upscayl_4x_upscayl-standard-4x.png");
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-}
-
-.project-box.villa .shape {
-  display: none;
+  background: #b89a7b;
 }
 
 .project-box.fenix {
@@ -576,43 +568,74 @@ footer {
   z-index: 1;
 }
 
-.project-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(140px, 20vw, 260px);
-  align-items: center;
-  gap: clamp(24px, 5vw, 72px);
-}
-
-.project-hero h1 {
-  min-width: 0;
-  margin: 20px 0 24px;
-}
-
-.project-hero__image {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  object-fit: cover;
-}
-
-.project-hero__image--logo {
-  object-fit: contain;
-  padding: 14px;
-  background: #080808;
-}
-
-@media (max-width: 700px) {
-  .project-hero {
-    grid-template-columns: minmax(0, 1fr) clamp(92px, 24vw, 150px);
-    gap: 14px;
-  }
-
-  .project-hero h1 {
-    font-size: clamp(36px, 9vw, 68px);
-  }
-}
-
 .portrait span {
   z-index: 3;
+}
+
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #f5f4ef;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.contact-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #718071;
+  border-radius: 50%;
+}
+
+.contact-icon--linkedin {
+  border-color: #0a66c2;
+  border-radius: 8px;
+  background: #0a66c2;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.08em;
+}
+
+.contact-icon svg,
+.contact-button svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.contact-item:hover > span:last-child {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.contact-actions .contact-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 8px;
+}
+
+@media (max-width: 760px) {
+  .contact-actions {
+    margin-top: 24px;
+  }
+
+  .contact-actions .contact-button {
+    margin-top: 8px;
+  }
 }
