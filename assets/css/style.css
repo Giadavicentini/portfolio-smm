@@ -180,8 +180,15 @@ h1 {
 }
 
 .project-box.villa {
-  background: #b89a7b;
+  background-color: #b89a7b;
   background-image: url("../images/page1_img1_upscayl_4x_upscayl-standard-4x.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.project-box.villa .shape {
+  display: none;
 }
 
 .project-box.fenix {
