@@ -276,8 +276,8 @@ h1 {
 .contact-inner {
   display: flex;
   justify-content: space-between;
-  align-items: end;
-  gap: 25px;
+  align-items: center;
+  gap: 36px;
 }
 
 .contact-banner .eyebrow {
@@ -292,10 +292,15 @@ h1 {
 }
 
 .contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 72px;
+  padding: 22px 30px;
   background: var(--accent);
   color: var(--ink);
-  padding: 14px 18px;
-  font-size: 11px;
+  font-size: 15px;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -522,11 +527,14 @@ footer {
     gap: 10px;
   }
   .contact-inner {
-    display: block;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
   }
   .contact-button {
-    display: inline-block;
-    margin-top: 23px;
+    min-height: 64px;
+    padding: 18px 24px;
+    font-size: 14px;
   }
   .profile-grid {
     grid-template-columns: 1fr;
@@ -669,19 +677,9 @@ footer {
   text-underline-offset: 4px;
 }
 
-.contact-actions .contact-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  margin-top: 8px;
-}
-
 @media (max-width: 760px) {
   .contact-actions {
     margin-top: 24px;
   }
 
-  .contact-actions .contact-button {
-    margin-top: 8px;
-  }
 }
